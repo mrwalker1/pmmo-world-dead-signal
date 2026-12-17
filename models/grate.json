@@ -1,0 +1,14 @@
+[
+  {"shape":"cube","color":"151c2b","position":[0,0.027,0],"size":[1.5,0.038,0.75],"ink":false},
+  {"shape":"cube","color":"56697a","position":[-0.675,0.056,0],"size":[0.064,0.027,0.69],"ink":false},
+  {"shape":"cube","color":"56697a","position":[-0.54,0.056,0],"size":[0.064,0.027,0.69],"ink":false},
+  {"shape":"cube","color":"56697a","position":[-0.405,0.056,0],"size":[0.064,0.027,0.69],"ink":false},
+  {"shape":"cube","color":"56697a","position":[-0.27,0.056,0],"size":[0.064,0.027,0.69],"ink":false},
+  {"shape":"cube","color":"56697a","position":[-0.135,0.056,0],"size":[0.064,0.027,0.69],"ink":false},
+  {"shape":"cube","color":"56697a","position":[0,0.056,0],"size":[0.064,0.027,0.69],"ink":false},
+  {"shape":"cube","color":"56697a","position":[0.135,0.056,0],"size":[0.064,0.027,0.69],"ink":false},
+  {"shape":"cube","color":"56697a","position":[0.27,0.056,0],"size":[0.064,0.027,0.69],"ink":false},
+  {"shape":"cube","color":"56697a","position":[0.405,0.056,0],"size":[0.064,0.027,0.69],"ink":false},
+  {"shape":"cube","color":"56697a","position":[0.54,0.056,0],"size":[0.064,0.027,0.69],"ink":false},
+  {"shape":"cube","color":"56697a","position":[0.675,0.056,0],"size":[0.064,0.027,0.69],"ink":false}
+]

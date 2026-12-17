@@ -1,0 +1,15 @@
+{
+  "name": "Hammer | Heavy rifle",
+  "model": "hammer",
+  "tint": "ffb733",
+  "size": [
+    3,
+    1
+  ],
+  "slot": "main",
+  "firearm": {
+    "damage": 64,
+    "speed": 92,
+    "interval_ticks": 17
+  }
+}

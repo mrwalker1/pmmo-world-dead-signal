@@ -1,0 +1,10 @@
+{
+  "model": "wall",
+  "visual": "plant",
+  "player_radius": 0.42,
+  "size": [
+    10.06,
+    10.2,
+    3.64
+  ]
+}

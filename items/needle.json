@@ -1,0 +1,15 @@
+{
+  "name": "Needle | Carbine",
+  "model": "needle",
+  "tint": "47edfc",
+  "size": [
+    3,
+    1
+  ],
+  "slot": "main",
+  "firearm": {
+    "damage": 22,
+    "speed": 76,
+    "interval_ticks": 8
+  }
+}

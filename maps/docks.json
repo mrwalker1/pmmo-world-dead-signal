@@ -1,0 +1,667 @@
+{
+  "field_limit": 32,
+  "generator": "flat",
+  "ground_color": "35404a",
+  "sky_color": "202447",
+  "horizon_color": "f08470",
+  "player_spawns": [
+    [
+      -1,
+      24
+    ],
+    [
+      1,
+      24
+    ],
+    [
+      -1,
+      26
+    ],
+    [
+      1,
+      26
+    ]
+  ],
+  "zones": {
+    "base": [
+      -4,
+      21,
+      4,
+      29
+    ],
+    "relay": [
+      -5,
+      -26,
+      5,
+      -16
+    ]
+  },
+  "talk_range": 3.5,
+  "npcs": [
+    {
+      "id": "doc",
+      "title": "Patch | Field medic",
+      "color": "985b42",
+      "hair": "1c2332",
+      "hood": true,
+      "x": -5.5,
+      "z": 24,
+      "greeting": "The dead swallowed the city. Get six kills to charge your radio, then follow the yellow arrows to the flashing mast. Hold its gold square for 12 seconds and bring the signal back to the blue pad.",
+      "replies": {
+        "How do I survive?": "Keep moving. Green walkers are slow. Orange runners close in fast. The violet wardens hit hard. Come back to me for treatment.",
+        "What about my squad?": "You can cover each other, but each radio needs its own kills. Stay connected to keep your current run. Death keeps the kills but costs you the signal.",
+        "Got a spare gun?": "Clear a run to unlock the Hammer. Check your pockets and swap it into your main slot for more punch. Talk to me again with free space for missing weapons."
+      }
+    }
+  ],
+  "mobs": {
+    "walker": [
+      [
+        -3,
+        10
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        11,
+        8
+      ],
+      [
+        -13,
+        6
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        -7,
+        0
+      ],
+      [
+        8,
+        -2
+      ],
+      [
+        21,
+        1
+      ],
+      [
+        -25,
+        -5
+      ],
+      [
+        -3,
+        -8
+      ],
+      [
+        4,
+        -10
+      ],
+      [
+        -17,
+        -15
+      ],
+      [
+        17,
+        -16
+      ],
+      [
+        -8,
+        -23
+      ],
+      [
+        8,
+        -23
+      ]
+    ],
+    "runner": [
+      [
+        -9,
+        8
+      ],
+      [
+        15,
+        3
+      ],
+      [
+        -1,
+        -4
+      ],
+      [
+        -11,
+        -10
+      ],
+      [
+        11,
+        -11
+      ],
+      [
+        -8,
+        -18
+      ],
+      [
+        8,
+        -18
+      ],
+      [
+        0,
+        -25
+      ]
+    ],
+    "warden": [
+      [
+        -15,
+        -4
+      ],
+      [
+        15,
+        -5
+      ],
+      [
+        0,
+        -14
+      ]
+    ]
+  },
+  "objects": [
+    {
+      "prefab": "mast",
+      "x": 0,
+      "z": -28.6
+    },
+    {
+      "prefab": "beacon",
+      "x": -6.1,
+      "z": -26
+    },
+    {
+      "prefab": "beacon",
+      "x": -6.1,
+      "z": -16
+    },
+    {
+      "prefab": "clinic",
+      "x": -5.1,
+      "z": 21
+    },
+    {
+      "prefab": "clinic",
+      "x": -5.1,
+      "z": 29
+    },
+    {
+      "prefab": "alarm",
+      "x": -9,
+      "z": 14
+    },
+    {
+      "prefab": "alarm",
+      "x": -9,
+      "z": -7
+    },
+    {
+      "prefab": "beacon",
+      "x": 6.1,
+      "z": -26
+    },
+    {
+      "prefab": "beacon",
+      "x": 6.1,
+      "z": -16
+    },
+    {
+      "prefab": "clinic",
+      "x": 5.1,
+      "z": 21
+    },
+    {
+      "prefab": "clinic",
+      "x": 5.1,
+      "z": 29
+    },
+    {
+      "prefab": "alarm",
+      "x": 9,
+      "z": 14
+    },
+    {
+      "prefab": "alarm",
+      "x": 9,
+      "z": -7
+    },
+    {
+      "prefab": "ambulance",
+      "x": -9,
+      "z": 24
+    },
+    {
+      "prefab": "rust",
+      "x": -15,
+      "z": 13
+    },
+    {
+      "prefab": "ocean",
+      "x": 15,
+      "z": 13
+    },
+    {
+      "prefab": "ocean",
+      "x": -20,
+      "z": -11
+    },
+    {
+      "prefab": "rust",
+      "x": 20,
+      "z": -11
+    },
+    {
+      "prefab": "rust",
+      "x": 11,
+      "z": 25
+    },
+    {
+      "prefab": "ocean",
+      "x": -24,
+      "z": 15
+    },
+    {
+      "prefab": "rust",
+      "x": 24,
+      "z": 15
+    },
+    {
+      "prefab": "ocean",
+      "x": 25,
+      "z": -24
+    },
+    {
+      "prefab": "rust",
+      "x": -25,
+      "z": -24
+    },
+    {
+      "prefab": "barrier",
+      "x": -6.23,
+      "z": 15.1
+    },
+    {
+      "prefab": "barrier",
+      "x": -10,
+      "z": 3.5
+    },
+    {
+      "prefab": "barrier",
+      "x": -5,
+      "z": -5.6
+    },
+    {
+      "prefab": "barrier",
+      "x": -14,
+      "z": -20
+    },
+    {
+      "prefab": "barrier",
+      "x": -21,
+      "z": 22
+    },
+    {
+      "prefab": "barrier",
+      "x": 6.23,
+      "z": 15.1
+    },
+    {
+      "prefab": "barrier",
+      "x": 10,
+      "z": 3.5
+    },
+    {
+      "prefab": "barrier",
+      "x": 5,
+      "z": -5.6
+    },
+    {
+      "prefab": "barrier",
+      "x": 14,
+      "z": -20
+    },
+    {
+      "prefab": "barrier",
+      "x": 21,
+      "z": 22
+    },
+    {
+      "prefab": "cab",
+      "x": -5,
+      "z": 5.25
+    },
+    {
+      "prefab": "cab",
+      "x": 5,
+      "z": -0.7
+    },
+    {
+      "prefab": "cab",
+      "x": -14,
+      "z": -11.5
+    },
+    {
+      "prefab": "cab",
+      "x": 19,
+      "z": 5
+    },
+    {
+      "prefab": "plant",
+      "x": -20.2,
+      "z": -30
+    },
+    {
+      "prefab": "lofts",
+      "x": -10.1,
+      "z": -30
+    },
+    {
+      "prefab": "lofts",
+      "x": 10.1,
+      "z": -30
+    },
+    {
+      "prefab": "plant",
+      "x": 20.2,
+      "z": -30
+    },
+    {
+      "prefab": "loftsWest",
+      "x": -30,
+      "z": -10.09
+    },
+    {
+      "prefab": "loftsWest",
+      "x": -30,
+      "z": 10.09
+    },
+    {
+      "prefab": "loftsEast",
+      "x": 30,
+      "z": -10.09
+    },
+    {
+      "prefab": "loftsEast",
+      "x": 30,
+      "z": 10.09
+    },
+    {
+      "prefab": "plantWest",
+      "x": -30,
+      "z": -20.18
+    },
+    {
+      "prefab": "plantWest",
+      "x": -30,
+      "z": 0
+    },
+    {
+      "prefab": "plantWest",
+      "x": -30,
+      "z": 20.18
+    },
+    {
+      "prefab": "plantEast",
+      "x": 30,
+      "z": -20.18
+    },
+    {
+      "prefab": "plantEast",
+      "x": 30,
+      "z": 0
+    },
+    {
+      "prefab": "plantEast",
+      "x": 30,
+      "z": 20.18
+    },
+    {
+      "prefab": "fence",
+      "x": -20.2,
+      "z": 31.2
+    },
+    {
+      "prefab": "fence",
+      "x": -10.1,
+      "z": 31.2
+    },
+    {
+      "prefab": "fence",
+      "x": 0,
+      "z": 31.2
+    },
+    {
+      "prefab": "fence",
+      "x": 10.1,
+      "z": 31.2
+    },
+    {
+      "prefab": "fence",
+      "x": 20.2,
+      "z": 31.2
+    },
+    {
+      "prefab": "plinth",
+      "x": -20,
+      "z": -3.8
+    },
+    {
+      "prefab": "plinth",
+      "x": 20,
+      "z": -3.8
+    },
+    {
+      "prefab": "freight",
+      "x": -24,
+      "z": 6
+    },
+    {
+      "prefab": "freight",
+      "x": -14,
+      "z": -25
+    },
+    {
+      "prefab": "freight",
+      "x": -19,
+      "z": 19
+    },
+    {
+      "prefab": "freight",
+      "x": 24,
+      "z": 6
+    },
+    {
+      "prefab": "freight",
+      "x": 14,
+      "z": -25
+    },
+    {
+      "prefab": "freight",
+      "x": 19,
+      "z": 19
+    }
+  ],
+  "decorations": [
+    {
+      "visual": "landing",
+      "x": 0,
+      "z": 25,
+      "yaw": 0
+    },
+    {
+      "visual": "uplink",
+      "x": 0,
+      "z": -21,
+      "yaw": 0
+    },
+    {
+      "visual": "road",
+      "x": 0,
+      "z": 9.6,
+      "yaw": 0
+    },
+    {
+      "visual": "road",
+      "x": 0,
+      "z": -7.4,
+      "yaw": 0
+    },
+    {
+      "visual": "craneWest",
+      "x": -20,
+      "z": -3.8,
+      "yaw": 0
+    },
+    {
+      "visual": "craneEast",
+      "x": 20,
+      "z": -3.8,
+      "yaw": 0
+    },
+    {
+      "visual": "stain",
+      "x": -2,
+      "z": 13,
+      "yaw": -2
+    },
+    {
+      "visual": "stain",
+      "x": 9,
+      "z": 11,
+      "yaw": 3
+    },
+    {
+      "visual": "stain",
+      "x": -8,
+      "z": -4,
+      "yaw": -2
+    },
+    {
+      "visual": "stain",
+      "x": 2,
+      "z": -12,
+      "yaw": 2
+    },
+    {
+      "visual": "stain",
+      "x": 14,
+      "z": 0,
+      "yaw": 2
+    },
+    {
+      "visual": "stain",
+      "x": -17,
+      "z": 0,
+      "yaw": -5
+    },
+    {
+      "visual": "stain",
+      "x": 17,
+      "z": -11,
+      "yaw": 5
+    },
+    {
+      "visual": "stain",
+      "x": -8,
+      "z": -21,
+      "yaw": -2
+    },
+    {
+      "visual": "stain",
+      "x": 7,
+      "z": 18,
+      "yaw": 1
+    },
+    {
+      "visual": "stain",
+      "x": -18,
+      "z": -20,
+      "yaw": 0
+    },
+    {
+      "visual": "stain",
+      "x": 23,
+      "z": 9,
+      "yaw": 5
+    },
+    {
+      "visual": "stain",
+      "x": -14,
+      "z": 24,
+      "yaw": -2
+    },
+    {
+      "visual": "grate",
+      "x": -7.23,
+      "z": -12,
+      "yaw": 0
+    },
+    {
+      "visual": "grate",
+      "x": -7.23,
+      "z": 0,
+      "yaw": 0
+    },
+    {
+      "visual": "grate",
+      "x": -7.23,
+      "z": 11,
+      "yaw": 0
+    },
+    {
+      "visual": "grate",
+      "x": -7.23,
+      "z": 19,
+      "yaw": 0
+    },
+    {
+      "visual": "grate",
+      "x": 7.23,
+      "z": -12,
+      "yaw": 0
+    },
+    {
+      "visual": "grate",
+      "x": 7.23,
+      "z": 0,
+      "yaw": 0
+    },
+    {
+      "visual": "grate",
+      "x": 7.23,
+      "z": 11,
+      "yaw": 0
+    },
+    {
+      "visual": "grate",
+      "x": 7.23,
+      "z": 19,
+      "yaw": 0
+    }
+  ],
+  "sound_sets": {
+    "needle": [
+      "snap",
+      "crack"
+    ],
+    "hammer": [
+      "boom"
+    ],
+    "walker": [
+      "moan"
+    ],
+    "runner": [
+      "snarl"
+    ],
+    "warden": [
+      "growl"
+    ]
+  }
+}

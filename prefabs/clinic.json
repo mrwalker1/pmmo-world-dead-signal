@@ -1,0 +1,16 @@
+{
+  "model": "wall",
+  "visual": "clinic",
+  "player_radius": 0.42,
+  "size": [
+    0.8,
+    3.11,
+    0.8
+  ],
+  "light": {
+    "color": "47edfc",
+    "height": 2.6,
+    "range": 7,
+    "energy": 1.65
+  }
+}

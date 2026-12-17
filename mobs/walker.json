@@ -1,0 +1,29 @@
+{
+  "name": "Dock walker",
+  "model": "walker",
+  "xp": 0,
+  "health": 60,
+  "respawn_seconds": 17,
+  "leash": 13,
+  "temperament": "aggressive",
+  "behavior": {
+    "type": "biped",
+    "aggro_radius": 10,
+    "restore_seconds": 9,
+    "chase_speed": 2.65,
+    "limp_speed": 1.7225,
+    "hop_speed": 1.06,
+    "stop_fraction": 0.83,
+    "windup_seconds": 0.23,
+    "punch_reach": 1.08,
+    "punch_damage": 13,
+    "punch_cooldown_ticks": 60,
+    "one_hand_cooldown_ticks": 85,
+    "bite_reach": 0.75,
+    "bite_damage": 10,
+    "bite_cooldown_ticks": 80,
+    "hit_tolerance": 0.13,
+    "max_target_height": 1.25,
+    "default_swing_height": 1.23
+  }
+}

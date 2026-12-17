@@ -1,0 +1,16 @@
+{
+  "model": "wall",
+  "visual": "ambulance",
+  "player_radius": 0.42,
+  "size": [
+    3.3,
+    2.93,
+    5.72
+  ],
+  "light": {
+    "color": "47edfc",
+    "height": 3,
+    "range": 9,
+    "energy": 1.7
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "model": "wall",
+  "visual": "loftsEast",
+  "player_radius": 0.42,
+  "size": [
+    3.64,
+    14.6,
+    10.06
+  ]
+}

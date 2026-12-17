@@ -1,0 +1,29 @@
+{
+  "name": "Fever runner",
+  "model": "runner",
+  "xp": 0,
+  "health": 42,
+  "respawn_seconds": 13,
+  "leash": 14,
+  "temperament": "aggressive",
+  "behavior": {
+    "type": "biped",
+    "aggro_radius": 11,
+    "restore_seconds": 9,
+    "chase_speed": 5.35,
+    "limp_speed": 3.4775,
+    "hop_speed": 2.14,
+    "stop_fraction": 0.83,
+    "windup_seconds": 0.23,
+    "punch_reach": 1.08,
+    "punch_damage": 10,
+    "punch_cooldown_ticks": 60,
+    "one_hand_cooldown_ticks": 85,
+    "bite_reach": 0.75,
+    "bite_damage": 8,
+    "bite_cooldown_ticks": 80,
+    "hit_tolerance": 0.13,
+    "max_target_height": 1.25,
+    "default_swing_height": 1.23
+  }
+}

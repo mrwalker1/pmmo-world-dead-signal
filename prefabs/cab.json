@@ -1,0 +1,10 @@
+{
+  "model": "wall",
+  "visual": "cab",
+  "player_radius": 0.42,
+  "size": [
+    2.4,
+    1.7,
+    4.9
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "model": "wall",
+  "visual": "beacon",
+  "player_radius": 0.42,
+  "size": [
+    0.8,
+    3.11,
+    0.8
+  ],
+  "light": {
+    "color": "ffb733",
+    "height": 2.6,
+    "range": 7,
+    "energy": 1.65
+  }
+}

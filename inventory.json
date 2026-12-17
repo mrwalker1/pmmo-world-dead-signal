@@ -1,0 +1,19 @@
+{
+  "starter": [
+    {
+      "kind": "needle",
+      "slot": "main"
+    }
+  ],
+  "layout": {
+    "pockets": [
+      4,
+      2
+    ],
+    "pack_width": 6,
+    "loot": [
+      4,
+      3
+    ]
+  }
+}

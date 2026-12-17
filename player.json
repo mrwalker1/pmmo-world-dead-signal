@@ -1,0 +1,7 @@
+{
+  "speed": 6.5,
+  "max_hp": 100,
+  "regen_delay": 6,
+  "regen_per_second": 3,
+  "respawn_seconds": 3
+}

@@ -1,0 +1,10 @@
+{
+  "model": "wall",
+  "visual": "plinth",
+  "player_radius": 0.42,
+  "size": [
+    4.52,
+    1.28,
+    4.52
+  ]
+}

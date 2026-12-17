@@ -1,0 +1,10 @@
+{
+  "model": "wall",
+  "visual": "freight",
+  "player_radius": 0.42,
+  "size": [
+    2.54,
+    1.22,
+    2.54
+  ]
+}

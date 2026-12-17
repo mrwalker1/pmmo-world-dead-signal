@@ -1,0 +1,10 @@
+{
+  "model": "wall",
+  "visual": "rust",
+  "player_radius": 0.42,
+  "size": [
+    3.4,
+    3.15,
+    7.24
+  ]
+}

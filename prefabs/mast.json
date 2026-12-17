@@ -1,0 +1,16 @@
+{
+  "model": "wall",
+  "visual": "mast",
+  "player_radius": 0.42,
+  "size": [
+    4.2,
+    14.32,
+    2.8
+  ],
+  "light": {
+    "color": "ffb733",
+    "height": 4,
+    "range": 12,
+    "energy": 2.2
+  }
+}

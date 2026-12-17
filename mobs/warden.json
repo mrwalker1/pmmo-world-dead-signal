@@ -1,0 +1,29 @@
+{
+  "name": "Plague warden",
+  "model": "warden",
+  "xp": 0,
+  "health": 180,
+  "respawn_seconds": 26,
+  "leash": 16,
+  "temperament": "aggressive",
+  "behavior": {
+    "type": "biped",
+    "aggro_radius": 12,
+    "restore_seconds": 9,
+    "chase_speed": 2.25,
+    "limp_speed": 1.4625000000000001,
+    "hop_speed": 0.9,
+    "stop_fraction": 0.83,
+    "windup_seconds": 0.42,
+    "punch_reach": 1.32,
+    "punch_damage": 28,
+    "punch_cooldown_ticks": 90,
+    "one_hand_cooldown_ticks": 85,
+    "bite_reach": 0.75,
+    "bite_damage": 21,
+    "bite_cooldown_ticks": 80,
+    "hit_tolerance": 0.13,
+    "max_target_height": 1.25,
+    "default_swing_height": 1.23
+  }
+}
